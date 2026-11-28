@@ -1,0 +1,53 @@
+{
+  "name": "omnidesign",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Omni Design: an open-source AI system design interviewer. Talk and draw on a whiteboard; it listens, reads your diagram, asks follow-ups and writes a debrief. Bring your own Claude, OpenAI or compatible API key.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/run.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.8.0",
+    "openai": "7.55.0"
+  },
+  "devDependencies": {
+    "playwright": "1.63.0"
+  },
+  "author": "Fenil Parmar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/11fenil11/OmniDesign.git"
+  },
+  "homepage": "https://github.com/11fenil11/OmniDesign#readme",
+  "bugs": {
+    "url": "https://github.com/11fenil11/OmniDesign/issues"
+  },
+  "keywords": [
+    "system-design",
+    "system-design-interview",
+    "mock-interview",
+    "ai-interviewer",
+    "interview-preparation",
+    "interview-practice",
+    "coding-interview",
+    "excalidraw",
+    "whiteboard",
+    "claude",
+    "anthropic",
+    "openai",
+    "chatgpt",
+    "llm",
+    "voice",
+    "speech-recognition",
+    "bring-your-own-key",
+    "no-build",
+    "single-file",
+    "education"
+  ]
+}

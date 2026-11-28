@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Omni Design logo">
+  <rect width="256" height="256" rx="58" fill="#131a2a"/>
+  <rect x="42" y="58" width="92" height="68" rx="15" fill="none" stroke="#ffffff" stroke-width="11"/>
+  <path d="M134 92h28a22 22 0 0 1 22 22v28" fill="none" stroke="#ffffff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="184" cy="182" r="46" fill="none" stroke="#44c8b6" stroke-width="5" stroke-dasharray="3 11" stroke-linecap="round" opacity=".75"/>
+  <circle cx="184" cy="182" r="26" fill="#44c8b6"/>
+  <circle cx="184" cy="182" r="9" fill="#131a2a"/>
+</svg>
